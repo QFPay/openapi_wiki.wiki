@@ -93,11 +93,12 @@ def make_resp_sign(data, key):
 
 | 参数名  | 说明 |
 | :---- | :---- |
+| notify_type | 通知类型 payment/refund | 
 | syssn | 交易唯一号 |
 | out_trade_sn | 外部订单号 |
 | pay_type | 支付方式 |
 | txdtm | 发起交易时间 |
-| txamt | 总金额 |
+| txamt | 总金额, 单位分 |
 | respcd | 交易结果码。成功为0000 |
 | sysdtm | 系统交易时间 |
 | cancel | 撤销／退款标记 0.未退款 2.已退款|
