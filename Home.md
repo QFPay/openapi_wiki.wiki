@@ -58,6 +58,8 @@ HTTP头部会设置以下项：
 签名python示例代码：
 
 ```
+import hashlib
+
 unicode_to_utf8 = lambda s: s.encode('utf-8') if isinstance(s, unicode) else s
 # 请求签名 data为数据字典
 def make_req_sign(data, key):
