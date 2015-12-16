@@ -1,7 +1,7 @@
 ## 钱方开放平台2.0 接口文档
 
 ### 业务流程
-
+![](https://raw.githubusercontent.com/QFPay/openapi_wiki/master/img/s.jpg)
 
 
 ### 编码
