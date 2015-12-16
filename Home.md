@@ -54,6 +54,35 @@ HTTP头部会设置以下项：
 1. 从http头部X-QF-SIGN字段取到签名
 2. 将http应答所有正文内容body部分和`KEY`拼接起来，对整个内容做MD5，得到的签名值和X-QF-SIGN中的签名对比一样则验证成功
 
+
+签名python示例代码：
+
+```
+unicode_to_utf8 = lambda s: s.encode('utf-8') if isinstance(s, unicode) else s
+# 请求签名 data为数据字典
+def make_req_sign(data, key):
+    keys = data.keys()
+    keys.sort()
+
+    p = []
+    for k in keys:
+        k = unicode_to_utf8(k)
+        v = unicode_to_utf8(data[k])
+        p.append('%s=%s'%(k,v))
+
+    unsign_str = '&'.join(p) + unicode_to_utf8(key)
+    s = hashlib.md5(unsign_str).hexdigest()
+    return s.upper()
+
+# 应答签名 data为返回的整个内容数据字符串
+def make_resp_sign(data, key):
+    unsign_str = unicode_to_utf8(data) + unicode_to_utf8(key)
+    s = hashlib.md5(unsign_str).hexdigest()
+    return s.upper()
+
+
+```
+
 ### 异步消息通知
 
 注意：异步消息通知有可能由于外部因素造成延迟，所以对实时要求高的场景请查询
