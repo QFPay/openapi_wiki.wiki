@@ -93,7 +93,7 @@ def make_resp_sign(data, key):
 
 | 参数名  | 说明 |
 | :---- | :---- |
-| notify_type | 通知类型 payment/refund | 
+| notify_type | 通知类型 payment | 
 | syssn | 交易唯一号 |
 | out_trade_sn | 外部订单号 |
 | pay_type | 支付方式 |
@@ -106,6 +106,7 @@ def make_resp_sign(data, key):
 | goods_info | 商品描述 |
 | ext | 扩展信息 |
 
+收到通知后，接收方输出 SUCCESS 表示已处理，否则会24小时内多次尝试发送通知。
 
 ### 支付API
 
