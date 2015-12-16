@@ -100,7 +100,7 @@ def make_resp_sign(data, key):
 | txamt | 总金额 |
 | respcd | 交易结果码。成功为0000 |
 | sysdtm | 系统交易时间 |
-| cancel | 撤销／退款标记 |
+| cancel | 撤销／退款标记 0.未退款 2.已退款|
 | goods_name | 商品名称 |
 | goods_info | 商品描述 |
 | ext | 扩展信息 |
