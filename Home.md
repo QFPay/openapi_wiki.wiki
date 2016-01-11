@@ -250,10 +250,13 @@ def make_resp_sign(data, key):
    
 | 参数名 | 是否必须 | 说明 |
 | :---- | :---- | :---- |
-| syssn | 是 | 交易唯一号 |
+| syssn | 否 | 原交易唯一号 |
+| out_trade_no | 否 | 原交易外部订单号 |
 | txamt | 是 | 金额 |
 | txdtm | 是 | 请求方时间 |
 | udid | 否 | 设备唯一id |
+
+其中syssn和out_trade_no必须传递一个
 
 
 ##### 应答参数: 
@@ -276,7 +279,8 @@ def make_resp_sign(data, key):
 
 | 参数名 | 是否必须 | 说明 |
 | :---- | :---- | :---- |
-| syssn | 是 | 交易唯一号 |
+| syssn | 是 | 原交易唯一号 |
+| out_trade_no | 是 | 退款号，并非原交易订单号 |
 | txamt | 是 | 金额 |
 | txdtm | 是 | 请求方时间 |
 | udid  | 否 | 设备唯一id |
