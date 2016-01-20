@@ -146,6 +146,7 @@ def make_resp_sign(data, key):
 | txdtm | 请求方交易时间 |
 | sysdtm |  系统时间|
 | qrcode | 扫码时返回，二维码内容 |
+| pay_params | 微信公众号支付返回，唤起微信支付的参数 |
 
 
 应答：
