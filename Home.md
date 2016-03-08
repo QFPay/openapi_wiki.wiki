@@ -8,6 +8,12 @@
 如无特别说明，以下所有接口参数返回使用UTF-8编码
 
 ### 公共参数
+#### 请求地址：
+正式： `https://openapi.qfpay.com`
+测试： `https://openapi-test.qfpay.com`
+
+推介使用测试环境接入
+
 
 #### 请求：
 
