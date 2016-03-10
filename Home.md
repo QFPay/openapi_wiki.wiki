@@ -207,6 +207,7 @@ def make_resp_sign(data, key):
 | syssn | 交易唯一号 |
 | out_trade_sn | 外部订单号 |
 | pay_type | 支付方式 |
+| order_type | 订单类型: payment 或refund |
 | txdtm | 发起交易时间 |
 | txamt | 总金额 |
 | sysdtm | 系统交易时间 |
