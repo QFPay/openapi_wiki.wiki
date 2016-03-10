@@ -138,7 +138,6 @@ def make_resp_sign(data, key):
 | pay_limit | 否 | 微信扫码或微信反扫的时候该参数值指定为`no_credit`禁止使用信用卡支付|
 | auth_code | 否 | 反扫时的码 | 
 | udid | 否 | 设备唯一id |
-| mchntid | 否 | 商户id |
 
 ###### 应答参数: 
 
