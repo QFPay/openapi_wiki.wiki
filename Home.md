@@ -21,6 +21,8 @@ http头部需要设置以下两项：
 
 `X-QF-APPCODE`: 分配给开发者的appcode
 
+`X-QF-MCHCODE`: 子商户模式下使用分配给每个子商户的号
+
 `X-QF-SIGN`: 按照签名算法生成的签名
 
 
@@ -198,7 +200,6 @@ def make_resp_sign(data, key):
 | :---- | :---- |
 | page | 页数 |
 | page_size | 每页数 |
-| page_num | 总页数 |
 | data | 交易数据，为list。里面的字段在下面描述 |
 
 
@@ -222,10 +223,8 @@ def make_resp_sign(data, key):
 
 ```
 {
-    "total_num": 1, 
     "page": 1,
     "resperr": "请求成功", 
-    "page_num": 1, 
     "page_size": 10, 
     "respmsg": "", 
     "respcd": "0000", 
