@@ -21,6 +21,8 @@ http头部需要设置以下两项：
 
 `X-QF-APPCODE`: 分配给开发者的appcode
 
+`X-QF-MCHCODE`: 子商户模式下使用分配给每个子商户的号
+
 `X-QF-SIGN`: 按照签名算法生成的签名
 
 
