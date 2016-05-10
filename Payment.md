@@ -136,7 +136,7 @@ def make_resp_sign(data, key):
 | txdtm | 是 | 请求方交易时间 格式为YYYY-mm-dd HH:MM:DD |
 | goods_name | 否 | 商品名称或标示 |
 | goods_info | 否 | 商品描述 |
-| openid | 否 | 微信公众号支付时的openid |
+| sub_openid | 否 | 微信公众号支付时的openid |
 | pay_limit | 否 | 微信扫码或微信反扫的时候该参数值指定为`no_credit`禁止使用信用卡支付|
 | auth_code | 否 | 反扫时的码 | 
 | udid | 否 | 设备唯一id |
