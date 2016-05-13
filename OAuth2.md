@@ -29,6 +29,7 @@ Authorization Server是我们的授权服务器，Resource Server是API服务器
 | client_id | 是 | 钱方分配的APPCODE |
 | redirect_uri | 是 | 授权回调地址 |
 | scope | 是 | 申请scope权限，如user_baseinfo |
+| response_type | 是 | 固定值code |
 | state | 否 | 自定义数据，会在回调的时候返回到回调地址 |
 
 用户授权跳转后，带上参数
