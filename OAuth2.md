@@ -108,3 +108,55 @@ Authorization Server是我们的授权服务器，Resource Server是API服务器
   "respmsg": ""
 }
 ```
+
+#### 用户交易信息
+
+地址：`/user1/tradelist`
+
+请求类型：GET
+
+调用参数
+
+| 参数名 | 是否必须 | 说明 |
+| :---- | :---- | :---- |
+| start_time | 是 | 查询起始时间，距现在不能超过三个月,格式为：2016-01-01 00:00:00|
+| end_time | 是 | 查询截止时间，截止时间与起始时间必须是同一个月 |
+| page | 是 | 查询第几页的数据 |
+| page_size | 是 | 查询数据条数，最多不超过100条 |
+
+返回结果
+
+| 参数名  | 说明 |
+| :---- | :---- |
+| page | 查询第几页 |
+| page_size | 查询当前条目数 |
+| pay_type | 支付类型 |
+| sysdtm | 系统时间 |
+| txcurrcd | 交易币种 |
+| txdtm | 交易时间 |
+| txamt | 交易金额，以分为单位 |
+| syssn | 系统流水号 |
+| customer_id | 消费者id |
+
+```
+{
+    "resperr": "请求成功", 
+    "respmsg": "", 
+    "respcd": "0000", 
+    "data": {
+        "page": 1,
+        "page_size": 10, 
+        "trade_list":[ 
+            {
+            "customer_id": 12345,
+            "pay_type": "800201", 
+            "sysdtm": "2015-12-15 14:09:38", 
+            "txcurrcd": "CNY", 
+            "txdtm": "2015-12-15 14:09:38", 
+            "txamt": "1", 
+            "syssn": "20151215016247", 
+            }
+        ]
+    }
+}
+```
