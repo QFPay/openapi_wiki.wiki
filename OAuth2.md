@@ -111,7 +111,7 @@ Authorization Server是我们的授权服务器，Resource Server是API服务器
 
 #### 用户交易信息
 
-地址：`/user1/tradelist`
+地址：`/user/v1/tradelist`
 
 请求类型：GET
 
