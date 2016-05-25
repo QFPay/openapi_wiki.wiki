@@ -84,6 +84,8 @@ Authorization Server是我们的授权服务器，Resource Server是API服务器
 
 请求类型：GET
 
+SCOPE: `user_baseinfo`
+
 调用参数
 
 | 参数名 | 是否必须 | 说明 |
@@ -115,10 +117,13 @@ Authorization Server是我们的授权服务器，Resource Server是API服务器
 
 请求类型：GET
 
+SCOPE: `user_tradelist`
+
 调用参数
 
 | 参数名 | 是否必须 | 说明 |
 | :---- | :---- | :---- |
+| access_token | 是 | 之前授权获取的access_token |
 | start_time | 是 | 查询起始时间，距现在不能超过三个月,格式为：2016-01-01 00:00:00|
 | end_time | 是 | 查询截止时间，截止时间与起始时间必须是同一个月 |
 | page | 是 | 查询第几页的数据 |
