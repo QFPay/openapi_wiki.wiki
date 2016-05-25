@@ -82,7 +82,7 @@ Authorization Server是我们的授权服务器，Resource Server是API服务器
 
 地址：`/user/v1/baseinfo`
 
-请求类型：POST
+请求类型：GET
 
 调用参数
 
