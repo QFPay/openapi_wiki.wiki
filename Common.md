@@ -155,6 +155,7 @@
 | :---- | :---- |
 |  brchbank_no| 联行号 |
 |  brchbank_name| 支行名 |
+|  headbank_id| 总行id |
 
 
 ```
