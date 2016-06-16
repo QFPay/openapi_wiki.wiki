@@ -72,7 +72,7 @@ Authorization Server是我们的授权服务器，Resource Server是API服务器
   "expires_in": 7200,
   "refresh_token": "13dbd85f-1f85-48a6-9394-2371a09a3fa2",
   "token_type": "Bearer",
-  "userid": 1000
+  "userid": "Ack"
 }
 ```
 
@@ -103,7 +103,7 @@ SCOPE: `user_baseinfo`
 {
   "data": {
     "nickname": "钱方小店",
-    "userid": 10000
+    "userid": "Ack"
   },
   "respcd": "0000",
   "resperr": "",
