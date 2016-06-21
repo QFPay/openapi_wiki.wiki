@@ -58,6 +58,7 @@
 | cate_id | 分类id   |
 | name    | 分类名称 |
 | descr   | 分类描述 |
+| weight       | 分类权重 |
 
 ```
 {
@@ -66,7 +67,8 @@
             {
                 "cate_id": "6171949838561785683",
                 "descr": "\u4fee\u6539\u4e86\u7684\u63cf\u8ff0",
-                "name": "\u4fee\u6539\u7684\u6d4b\u8bd5\u5206\u7c7b"
+                "name": "\u4fee\u6539\u7684\u6d4b\u8bd5\u5206\u7c7b",
+                "weight": 100
             }
         ]
     },
@@ -158,6 +160,7 @@
 | spec     | 商品规格       |
 | txamt    | 商品金额单位分 |
 | img      | 商品主图片     |
+| weight      | 商品权重 |
 
 ```
 {
@@ -173,7 +176,8 @@
                 "spec": "\u4e2a",
                 "txamt": "1",
                 "txcurrcd": "CNY",
-                "unionid": "6175608464989510995"
+                "unionid": "6175608464989510995",
+                "weight": 100
             }
         ]
     },
