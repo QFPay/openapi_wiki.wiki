@@ -35,3 +35,22 @@ https://openapi-test.qfpay.com/tool/v1/get_weixin_oauth_code?app_code=4A7D18AF84
 | 参数名  | 说明 |
 | :---- | :---- |
 | openid |  微信openid |
+
+
+3 跳转到支付页面
+
+获取支付参数后  到指定页面完成支付  后并跳转`https://o2.qfpay.com/q/direct`  并带上以下参数
+
+| 参数名       | 说明           |
+| :----        | :----          |
+| mchntnm      | 商户名         |
+| txamt        | 金额           |
+| goods_name   | 商品名称       |
+| redirect_url | 完成后跳转地址 |
+| package      | 微信返回参数   |
+| timeStamp    | 微信返回参数   |
+| signType     | 微信返回参数   |
+| paySign      | 微信返回参数   |
+| appId        | 微信返回参数   |
+| nonceStr     | 微信返回参数   |
+
