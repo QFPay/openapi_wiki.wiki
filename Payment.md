@@ -104,7 +104,7 @@ def make_resp_sign(data, key):
 | notify_type | 通知类型 payment | 
 | syssn | 交易唯一号 |
 | orig_syssn | 原交易流水号 |
-| out_trade_sn | 外部订单号 |
+| out_trade_no | 外部订单号 |
 | pay_type | 支付方式 |
 | txdtm | 发起交易时间 |
 | txamt | 总金额, 单位分 |
