@@ -185,6 +185,7 @@
                 "name": "\u6d4b\u8bd5\u5546\u54c1",
                 "spec": "\u4e2a",
                 "txamt": "1",
+                "origamt": "1",
                 "txcurrcd": "CNY",
                 "unionid": "6175608464989510995",
                 "weight": 100
