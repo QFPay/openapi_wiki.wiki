@@ -131,7 +131,7 @@ def make_resp_sign(data, key):
 | :---- | :---- | :---- |
 | txamt | 是 | 支付金额，单位分|
 | txcurrcd | 是 | 币种  港币：HKD 人民币：CNY [?](https://en.wikipedia.org/wiki/ISO_4217) |
-| pay_type | 是 | 支付类型 支付宝扫码:800101 支付宝反扫:800108 微信扫码:800201 微信刷卡:800208 微信公众号支付:800207 |
+| pay_type | 是 | 支付类型 支付宝扫码:800101 支付宝反扫:800108 微信扫码:800201 微信刷卡:800208 微信公众号支付:800207  微信APP支付: 800210|
 | out_trade_no | 是 | 外部订单号 |
 | txdtm | 是 | 请求方交易时间 格式为YYYY-mm-dd HH:MM:DD |
 | goods_name | 是 | 商品名称或标示 |
