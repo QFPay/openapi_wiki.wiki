@@ -111,6 +111,47 @@ SCOPE: `user_baseinfo`
 }
 ```
 
+#### 用户信息info
+
+地址：`/user/v1/info`
+
+请求类型：GET
+
+SCOPE: `user_info`
+
+调用参数
+
+| 参数名 | 是否必须 | 说明 |
+| :---- | :---- | :---- |
+| access_token | 是 | 之前授权获取的access_token |
+
+返回结果
+
+| 参数名  | 说明 |
+| :---- | :---- |
+| nickname | 商户名称 |
+| userid | 用户id |
+| longitude | 经度 |
+| latitude | 纬度 |
+| category | 商户行业分类 |
+| region | 商户所属商圈|
+
+```
+{
+  "data": {
+    "nickname": "钱方小店",
+    "userid": "Ack",
+    "longitude": 1.111111,
+    "latitude": 1.1111111,
+    "category": ["餐饮", "快餐"],
+    "region": "望京SOHO"
+  },
+  "respcd": "0000",
+  "resperr": "",
+  "respmsg": ""
+}
+```
+
 #### 用户交易信息
 
 地址：`/user/v1/tradelist`
