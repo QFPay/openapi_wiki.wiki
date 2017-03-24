@@ -21,7 +21,7 @@
 
 ```
 {
-    {'data': [{'date': '2016-04-12', 'payamt': 10, 'status': 'havepay'},
+    'data': [{'date': '2016-04-12', 'payamt': 10, 'status': 'havepay'},
            {'date': '2016-04-13', 'payamt': 2, 'status': 'havepay'},
            {'date': '2016-04-13', 'payamt': 7, 'status': 'havepay'},
            {'date': '2016-04-14', 'payamt': 2, 'status': 'havepay'},
@@ -56,10 +56,9 @@
            {'date': '2016-07-12', 'payamt': 48721, 'status': 'havepay'},
            {'date': '2016-07-14', 'payamt': 2, 'status': 'havepay'},
            {'date': '2016-07-15', 'payamt': 1, 'status': 'havepay'}],
- 'respcd': '0000',
- 'resperr': '',
- 'respmsg': ''}
-
+    'respcd': '0000',
+    'resperr': '',
+    'respmsg': ''
 }
 ```
 
