@@ -24,7 +24,8 @@ http头部需要设置以下两项：
 
 `X-QF-SIGN`: 按照签名算法生成的签名
 
-请求为http表单形式，或URL上带参数形式。如：http://openapi.qfpay.com/trade/v1/payment?txamt=1&txdtm=2017-01-02 11:23:33
+请求为http表单形式，或URL上带参数形式。
+如：https://openapi.qfpay.com/trade/v1/payment?txamt=1&out_trade_no=1231231231231231
 
 #### 应答：
 
@@ -32,7 +33,7 @@ HTTP头部会设置以下项：
 
 `X-QF-SIGN`: 签名
 
-应答返回是一个json字符串
+应答返回数据是一个json字符串
 
 公共返回参数：
 
