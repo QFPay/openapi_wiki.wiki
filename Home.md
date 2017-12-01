@@ -1,6 +1,6 @@
 0. [接入准备](https://github.com/QFPay/openapi_wiki/wiki/接入准备)
 1. [支付](https://github.com/QFPay/openapi_wiki/wiki/Payment)
-2. [代付](https://github.com/QFPay/openapi_wiki/wiki/接入准备)
+2. [代付](https://github.com/QFPay/openapi_wiki/wiki/代付)
 3. [微信公众号信息](https://github.com/QFPay/openapi_wiki/wiki/Openid)
 4. [用户授权 OAuth2](https://github.com/QFPay/openapi_wiki/wiki/OAuth2)
 5. [商户信息](https://github.com/QFPay/openapi_wiki/wiki/Mch)
