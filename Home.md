@@ -6,6 +6,5 @@
 5. [商户信息](https://github.com/QFPay/openapi_wiki/wiki/Mch)
 6. [商品](https://github.com/QFPay/openapi_wiki/wiki/Goods)
 7. [公共信息：地址、银行信息等](https://github.com/QFPay/openapi_wiki/wiki/Common)
-8. [结算信息](https://github.com/QFPay/openapi_wiki/wiki/Settle)
 9. [会员信息](https://github.com/QFPay/openapi_wiki/wiki/会员信息)
 10. [会员储值](https://github.com/QFPay/openapi_wiki/wiki/会员储值)
