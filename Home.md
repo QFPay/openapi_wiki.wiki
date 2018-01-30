@@ -8,3 +8,4 @@
 * [公共信息：地址、银行信息等](https://github.com/QFPay/openapi_wiki/wiki/Common)
 * [会员信息](https://github.com/QFPay/openapi_wiki/wiki/会员信息)
 * [会员储值](https://github.com/QFPay/openapi_wiki/wiki/会员储值)
+* [好近商户App](https://github.com/QFPay/openapi_wiki/wiki/好近商户App)
