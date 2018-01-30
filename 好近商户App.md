@@ -221,58 +221,6 @@ QFPAY.call('setNavTitle', {
     console.log(cb.ret)
 })
 ```
-
-#### setNavMenu
-
-功能： 设置右上角菜单
-
-| 参数      | 功能         |
-| ------- | ---------- |
-| menus   | 所有菜单的集合    |
-| buttons | 所有导航栏按钮的集合 |
-
-| menu参数 | 功能                    |
-| ------ | --------------------- |
-| type   | 类型uri                 |
-| uri    | (type=uri)URL或者原生界面代码 |
-| icon   | (可选）icon地址            |
-| title  | 菜单标题                  |
-
-| button参数 | 功能                    |
-| -------- | --------------------- |
-| type     | 类型uri                 |
-| uri      | (type=uri)URL或者原生界面代码 |
-| icon     | (可选）icon地址            |
-| title    | (可选）菜单标题              |
-
-| 返回值  | 功能     |
-| ---- | ------ |
-| ret  | OK代表成功 |
-
-```js
-QFPAY.call('setNavMenu', {
-    menus: [
-        {
-            type: 'uri',
-            uri: 'hjsh://xx',
-            icon: 'https://1.png',
-            title: '测试菜单',
-        }
-    ],
-    buttons: [
-        {
-            type: 'uri',
-            uri: 'hjsh://xxx',
-            icon: 'https://1.png',
-            title: '',
-        }
-    ]
-}, function(cb){
-    console.log(cb.ret)
-})
-```
-
-
 #### scanQrcode
 
 功能： 扫描二维码获取内容
