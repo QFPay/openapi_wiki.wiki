@@ -228,11 +228,11 @@
 
 例子：
 
-跳转到URL： https://openapi-test.qfpay.com/trade/v1/h5pay?app_code=ADQWEJKALDKJSLDKAJ&txamt=1&out_trade_no=123456&txdtm=2018-06-20 12:33:33&goods_name= 测试&redirect_uri=https://www.test.com/hello&sign=HJADHIQWUYKDHKASJD
+跳转到URL： https://openapi-test.qfpay.com/trade/v1/h5pay?goods_name=%E6%B5%8B%E8%AF%95&redirect_uri=http%3A%2F%2Fwww.baidu.com&app_code=AAAAAAAAAAAAAAAABBBBBBBBBBBBBBBB&txdtm=2018-06-20+13%3A04%3A53&txamt=2&out_trade_no=047093&sign=D05F30AEB06D0C1A3A4529FB499B25E0
 
 完成支付后，页面会跳转到
 
-http://www.test.com/hello
+http://www.baidu.com
 
 
 
