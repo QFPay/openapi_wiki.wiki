@@ -204,3 +204,38 @@
     "sysdtm": "2015-12-15 14:26:19"
 }
 ```
+
+##### 5. 公众号支付简化版
+
+地址: `/trade/v1/h5pay`  
+描述: 发起微信公众号支付
+注意：只需要跳转到此url并带上参数即可。此接口不使用其他接口的调用方式。并且appcode和sign都改为通过参数传递。
+
+###### 请求参数:
+
+| 参数名 | 是否必须 | 说明 |
+| :---- | :---- | :---- |
+| app_code | 是 | 同上 |
+| txamt | 是 | 支付金额，单位分|
+| out_trade_no | 是 | 外部订单号，外部订单唯一标示 |
+| txdtm | 是 | 请求方交易时间 格式为YYYY-mm-dd HH:MM:DD |
+| goods_name | 否 | 商品名称或标示 |
+| redirect_uri | 是 | 支付成功后点击完成跳转页面 |
+| sign | 是 | 签名结果 |
+
+
+例子：
+
+跳转到URL： https://openapi-test.qfpay.com/trade/v1/h5pay?app_code=ADQWEJKALDKJSLDKAJ&txamt=1&out_trade_no=123456&txdtm=2018-06-20 12:33:33&goods_name= 测试&redirect_uri=https://www.test.com/hello
+
+完成支付后，页面会跳转到
+
+http://www.test.com/hello
+
+
+
+
+
+
+
+
