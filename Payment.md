@@ -223,6 +223,7 @@
 | txdtm | 是 | 请求方交易时间 格式为YYYY-mm-dd HH:MM:DD |
 | goods_name | 否 | 商品名称或标示 |
 | redirect_uri | 是 | 支付成功后点击完成跳转页面 |
+| mchid | 否 | 如果有子商户，传子商户id |
 | sign | 是 | 签名结果 |
 
 
