@@ -43,6 +43,21 @@
 | qrcode | 扫码时返回，二维码内容 |
 | pay_params | 微信公众号支付返回，唤起微信支付的参数 |
 
+ 当busicd为app支付时，pay_params参数如下：
+
+| 参数名 | 说明 |
+| :---- | :---- |
+| appid | 微信appid |
+| noncestr | 随机码 |
+| package | 微信参数 |
+| partnerid | 微信商户号 |
+| prepayid | 预下单id |
+| sign | 签名 |
+| timestamp | 时间戳 |
+
+将以上参数输入到sdk的参数里即可
+
+
 
 应答：
 
