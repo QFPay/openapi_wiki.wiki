@@ -56,6 +56,8 @@
 | paySign | 签名 |
 | timeStamp | 时间戳 |
 
+把以上参数传给jssdk
+
  当busicd为app支付时，pay_params参数如下：
 
 | 参数名 | 说明 |
