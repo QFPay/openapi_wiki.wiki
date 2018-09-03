@@ -43,6 +43,19 @@
 | qrcode | 扫码时返回，二维码内容 |
 | pay_params | 微信公众号支付返回，唤起微信支付的参数 |
 
+
+ 当busicd为公众号支付时，pay_params参数如下：
+
+| 参数名 | 说明 |
+| :---- | :---- |
+| appId | 微信appid |
+| nonceStr | 随机码 |
+| package | 微信参数 |
+| prepay_id | 预下单id |
+| signType | 签名类型 |
+| paySign | 签名 |
+| timeStamp | 时间戳 |
+
  当busicd为app支付时，pay_params参数如下：
 
 | 参数名 | 说明 |
