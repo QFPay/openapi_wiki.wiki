@@ -1,9 +1,8 @@
-# 用于获取openid的接口
+# 公众号支付之前获取openid的接口的方式如下
 
 请参考微信公众平台oauth接口流程使用本接口
 
-
-1 获取微信oauth的code
+第一步： 获取微信oauth的code
 
 页面跳转到`/tool/v1/get_weixin_oauth_code`
 注意这里的签名放在get参数里而不是http头中
@@ -21,7 +20,7 @@ URL 如
 https://openapi-test.qfpay.com/tool/v1/get_weixin_oauth_code?app_code=4A7D18AF8496425193E510DEC8E9526F&redirect_uri=http://test.qfpay.com/get_code&sign=7053a00d838748f4401be12a835d3087
 ```
 
-2 获取openid
+第二步：获取openid
 
 使用上一步获取到的code换取openid`/tool/v1/get_weixin_openid`
 本接口签名方式同之前，放在HTTP头中
@@ -37,7 +36,7 @@ https://openapi-test.qfpay.com/tool/v1/get_weixin_oauth_code?app_code=4A7D18AF84
 | openid |  微信openid |
 
 
-3 跳转到支付页面
+第三步： 跳转到支付页面
 
 获取支付参数后  到指定页面完成支付  后并跳转`https://o2.qfpay.com/q/direct`  并带上以下参数
 
