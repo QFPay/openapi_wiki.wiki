@@ -53,3 +53,24 @@ https://openapi-test.qfpay.com/tool/v1/get_weixin_oauth_code?app_code=4A7D18AF84
 | appId        | 微信返回参数   |
 | nonceStr     | 微信返回参数   |
 
+
+#### 2. 反扫之前获取openid
+
+地址: `/tool/v1/get_openid_by_authcode`  
+描述: 发起消费交易
+
+
+###### 请求参数:
+
+| 参数名 | 是否必须 | 说明 |
+| :---- | :---- | :---- |
+| mchid | 否 | 如果有子商户，传子商户id |
+
+###### 应答参数: 
+
+| 参数名 | 说明 |
+| :---- | :---- |
+| mchid| 子商户号 |
+| appid | 微信appid |
+| openid | 微信openid |
+
