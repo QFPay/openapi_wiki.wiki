@@ -64,6 +64,7 @@ https://openapi-test.qfpay.com/tool/v1/get_weixin_oauth_code?app_code=4A7D18AF84
 
 | 参数名 | 是否必须 | 说明 |
 | :---- | :---- | :---- |
+| auth_code | 是 | 反扫时的码 |
 | mchid | 否 | 如果有子商户，传子商户id |
 
 ###### 应答参数: 
